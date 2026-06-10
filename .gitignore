@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local model assets and generated textures
+*.fbx
+*.pmx
+*.pmd
+*.blend
+*.glb
+*.gltf
+*.vrm
+*.obj
+*.mtl
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.dds
+*.exr
+*.hdr
+Materials/
+
+# Local preview artifacts
+preview-check*.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

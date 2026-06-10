@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TohsakaRin Model Preview</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main class="viewer-shell">
+      <section class="viewport" aria-label="3D model preview">
+        <canvas id="viewer"></canvas>
+        <div class="status" id="status">Loading FBX...</div>
+        <div class="toolbar" aria-label="viewer controls">
+          <button id="reset-view" type="button" title="Reset view">Reset</button>
+          <button id="toggle-wireframe" type="button" title="Toggle wireframe">Wire</button>
+          <button id="toggle-rotate" type="button" title="Toggle auto rotate">Rotate</button>
+        </div>
+      </section>
+      <aside class="side-panel" aria-label="asset inspector">
+        <header>
+          <p class="eyebrow">FBX Preview</p>
+          <h1>Art_TohsakaRin_00</h1>
+        </header>
+        <section>
+          <h2>Scene</h2>
+          <dl class="stats" id="scene-stats">
+            <div><dt>Meshes</dt><dd>-</dd></div>
+            <div><dt>Materials</dt><dd>-</dd></div>
+            <div><dt>Triangles</dt><dd>-</dd></div>
+            <div><dt>Bones</dt><dd>-</dd></div>
+          </dl>
+        </section>
+        <section>
+          <h2>Lighting</h2>
+          <div class="control-grid" id="lighting-presets">
+            <button type="button" data-lighting="studio">Studio</button>
+            <button type="button" data-lighting="display">Display</button>
+            <button type="button" data-lighting="neon">Neon</button>
+            <button type="button" data-lighting="warm">Warm</button>
+          </div>
+        </section>
+        <section>
+          <h2>Camera</h2>
+          <div class="control-grid" id="camera-presets">
+            <button type="button" data-camera="full">Full</button>
+            <button type="button" data-camera="portrait">Portrait</button>
+            <button type="button" data-camera="back">Back</button>
+            <button type="button" data-camera="detail">Detail</button>
+          </div>
+        </section>
+        <section>
+          <h2>Variants</h2>
+          <label class="field">
+            <span>Hair</span>
+            <select id="hair-variant">
+              <option value="original">Original</option>
+              <option value="Red">Red</option>
+              <option value="Blue">Blue</option>
+              <option value="Violet">Violet</option>
+              <option value="Silver">Silver</option>
+              <option value="Gold">Gold</option>
+              <option value="EreshGold">Eresh Gold</option>
+              <option value="EreshGoldLight">Eresh Light</option>
+              <option value="EreshGoldWarm">Eresh Warm</option>
+            </select>
+          </label>
+          <label class="toggle-row">
+            <span>Bloom</span>
+            <input id="toggle-bloom" type="checkbox" checked />
+          </label>
+          <label class="toggle-row">
+            <span>Outline</span>
+            <input id="toggle-outline" type="checkbox" checked />
+          </label>
+          <label class="toggle-row">
+            <span>Silk Hair</span>
+            <input id="toggle-silk-hair" type="checkbox" checked />
+          </label>
+        </section>
+        <section>
+          <h2>Materials</h2>
+          <div class="material-list" id="material-list"></div>
+        </section>
+        <section>
+          <h2>Asset</h2>
+          <p class="notes">
+            Binary FBX 7500 · Unity-style material JSON · PNG texture set · toon-oriented preview materials
+          </p>
+        </section>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
